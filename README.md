@@ -1,6 +1,6 @@
 ### Hi, I'm Achuthaperumal 👋
 
-I'm an Instrumentation and Test Engineer and LabVIEW architect based in Bengaluru. For more than 11 years I've built automated test equipment, test rigs and computer-vision inspection systems. That covers everything from the DAQ and fieldbus wiring up to the application architecture that ties it all together. I'm currently a Senior Lead Engineer at Collins Aerospace.
+I'm a Test & Instrumentation Engineer and LabVIEW architect based in Bengaluru. For more than 11 years I've built automated test equipment, test rigs and computer-vision inspection systems. That covers everything from the DAQ and fieldbus wiring up to the application architecture that ties it all together. I'm currently a Senior Lead Engineer at Collins Aerospace.
 
 **What I work on**
 
